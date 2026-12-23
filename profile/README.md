@@ -145,13 +145,18 @@ Sign in with your Forminit account through OAuth and approve the requested permi
 
 No credit card required. The Free plan includes:
 
-- **1 form** and **100 submissions per month**
-- **100 MB of file storage**, with up to **25 MB of files per submission**
+- **250 submissions per month**
+- **File upload with 100 MB of file storage**, with up to **25 MB of files per submission**
 - Server-side validation and spam protection
 - Email notifications and custom redirections
 - Workflows with conditions, email notifications and status actions
-- **1 AI Classify step per workflow**
+- Slack, Discord notifications
+- Webhook
+- CSV Exports
+- Field based advance analytics
+- UTM, Clickids analytics
 - MCP server access to work with your forms from compatible AI tools
+- ChatGPT plugin and Claude connector
 - An unlimited submission archive; spam is automatically deleted after 30 days
 
 [Compare plans](https://forminit.com/pricing/) for more forms and submissions, integrations, CSV export, REST API access, analytics, retention controls and team features.
